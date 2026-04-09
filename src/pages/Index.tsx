@@ -26,7 +26,7 @@ const techStack = [
 
 const timeline = [
   {
-    period: "2024 — Present",
+    period: "2026 — Present",
     title: "Founder & Lead Developer",
     org: "Multiple Projects",
     points: [
@@ -37,7 +37,7 @@ const timeline = [
     ],
   },
   {
-    period: "2023 — 2024",
+    period: "2025 — 2024",
     title: "Self-taught Developer",
     org: "Independent",
     points: [
