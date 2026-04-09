@@ -1,76 +1,78 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&duration=3000&color=FFFFFF&center=true&vCenter=true&width=500&lines=92lr" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=50&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=92lr" />
 </p>
 
-<p align="center">
+<p align="center" style="font-family:Orbitron, sans-serif;">
   <b>Ansh Singh</b><br/>
   Developer • Bot Engineer • Platform Builder
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Scalable%20Systems-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Discord-Bots-000000?style=for-the-badge&logo=discord&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Stack-Node.js-000000?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <a href="https://github.com/titanxdevz">
+    <img src="https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://youtube.com/@titanxdev">
+    <img src="https://img.shields.io/badge/YouTube-Channel-000000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Discord-92lr-000000?style=for-the-badge&logo=discord&logoColor=white"/>
 </p>
 
 ---
 
-## Overview
+## <span style="font-family:Orbitron;">ABOUT</span>
 
-Building high-performance Discord bots, web platforms, hosting infrastructure, and automation systems. Focused on speed, scalability, and clean user experience.
+<span style="font-family:Orbitron;">
+Building scalable Discord bots, web platforms, hosting infrastructure, and automation systems.  
+Focused on speed, performance, and clean user experience.
+</span>
 
 ---
 
-## Projects
+## <span style="font-family:Orbitron;">PROJECTS</span>
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/globe.svg" width="16" style="filter: invert(1);"/> Botliy
+### Botliy  
 - https://botliy.online  
 - https://discord.botliy.online  
 
 ---
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/server.svg" width="16" style="filter: invert(1);"/> Vexanode
+### Vexanode  
 - https://vexanode.cloud  
 - https://discord.vexanode.cloud  
 
 ---
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="16" style="filter: invert(1);"/> Revanant
+### Revanant  
 - https://discord.com/oauth2/authorize?client_id=1477510214457626634&permissions=8&integration_type=0&scope=bot+applications.commands  
 
 ---
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/music.svg" width="16" style="filter: invert(1);"/> Flixo
+### Flixo  
 - https://discord.com/oauth2/authorize?client_id=1380994881731952741&permissions=4790026834665408&response_type=code&redirect_uri=https%3A%2F%2Fdiscord.gg%2FZx6C6VN5Rk&integration_type=0&scope=bot+identify  
 - https://flixobit.in  
 
 ---
 
-## Tech Stack
+## <span style="font-family:Orbitron;">TECH STACK</span>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/javascript.svg" width="18" style="filter: invert(1);"/> 
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="18" style="filter: invert(1);"/> 
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/html5.svg" width="18" style="filter: invert(1);"/> 
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/css3.svg" width="18" style="filter: invert(1);"/> 
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linux.svg" width="18" style="filter: invert(1);"/> 
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongodb.svg" width="18" style="filter: invert(1);"/> 
-</p>
+<span style="font-family:Orbitron;">
+JavaScript • Node.js • Discord API • HTML • CSS • Linux • MongoDB
+</span>
 
 ---
 
-## Contact
+## <span style="font-family:Orbitron;">CONTACT</span>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="18" style="filter: invert(1);"/> 92lr  
-  <br/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" width="18" style="filter: invert(1);"/> https://github.com/titanxdevz  
-  <br/>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" width="18" style="filter: invert(1);"/> https://youtube.com/@titanxdev  
-</p>
+<span style="font-family:Orbitron;">
+Discord: 92lr  
+GitHub: https://github.com/titanxdevz  
+YouTube: https://youtube.com/@titanxdev  
+</span>
 
 ---
 
-## Philosophy
+## <span style="font-family:Orbitron;">PHILOSOPHY</span>
 
-> Build fast. Scale smart. Keep systems reliable.
+<span style="font-family:Orbitron;">
+Build fast • Scale smart • Keep systems reliable
+</span>
