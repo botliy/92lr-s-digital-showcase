@@ -1,4 +1,5 @@
 import { ExternalLink, Globe, MessageCircle } from "lucide-react";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const projects = [
   {
@@ -21,7 +22,7 @@ const projects = [
   },
   {
     name: "Revanant",
-    desc: "A fast and advanced security bot with full moderation and protection features, designed to keep Discord servers safe.",
+    desc: "A fast and advanced security bot with full moderation and protection features, designed to keep Discord servers safe and efficient.",
     links: [
       { label: "Invite Bot", url: "https://discord.com/oauth2/authorize?client_id=1477510214457626634&permissions=8&integration_type=0&scope=bot+applications.commands", icon: ExternalLink },
     ],
@@ -39,25 +40,30 @@ const projects = [
 ];
 
 export default function Projects() {
-  return (
-    <section className="py-24">
-      <div className="container mx-auto px-4">
-        <h2 className="mb-2 font-mono text-sm text-primary tracking-widest uppercase text-center">Portfolio</h2>
-        <h1 className="mb-4 text-center text-4xl font-bold">My Projects</h1>
-        <p className="mx-auto mb-16 max-w-xl text-center text-muted-foreground">
-          A collection of platforms, bots, and tools I've built for real communities.
-        </p>
+  const scrollRef = useScrollReveal();
 
-        <div className="grid gap-8 md:grid-cols-2">
-          {projects.map((project, i) => (
+  return (
+    <section ref={scrollRef} className="page-enter py-24">
+      <div className="container mx-auto px-4">
+        <div className="reveal mb-4 text-center">
+          <p className="mb-2 font-mono text-sm text-muted-foreground tracking-wider">PORTFOLIO</p>
+          <h1 className="text-4xl font-bold sm:text-5xl">My Projects</h1>
+        </div>
+        <div className="reveal mb-16 text-center">
+          <p className="mx-auto max-w-lg text-muted-foreground">
+            Platforms, bots, and tools built for real communities and users.
+          </p>
+        </div>
+
+        <div className="stagger grid gap-8 md:grid-cols-2">
+          {projects.map((project) => (
             <div
               key={project.name}
-              className="card-hover rounded-xl border border-border bg-card p-8 animate-fade-in"
-              style={{ animationDelay: `${i * 0.1}s` }}
+              className="reveal card-lift rounded-xl border border-border bg-card p-8"
             >
               <div className="mb-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
-                  <span key={tag} className="rounded-full bg-accent px-3 py-1 text-xs font-medium text-accent-foreground">
+                  <span key={tag} className="rounded-full bg-secondary px-3 py-1 text-xs font-medium text-secondary-foreground">
                     {tag}
                   </span>
                 ))}
@@ -71,7 +77,7 @@ export default function Projects() {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground"
+                    className="inline-flex items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium transition-colors hover:bg-secondary"
                   >
                     <link.icon className="h-4 w-4" />
                     {link.label}
