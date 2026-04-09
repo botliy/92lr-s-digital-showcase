@@ -120,7 +120,7 @@ export default function Index() {
           <div className="mx-auto w-full max-w-5xl">
             <div className="reveal">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3 py-1.5">
-                <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+                <span className="h-2 w-2 rounded-full bg-foreground/60 animate-pulse" />
                 <span className="text-xs text-muted-foreground">Available for projects</span>
               </div>
             </div>
