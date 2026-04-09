@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const words = ["Discord Bots", "Websites", "Hosting", "Automation", "Platforms"];
+const words = ["Discord Bots", "Websites", "Hosting Platforms", "Automation", "Digital Products"];
 
 export default function Typewriter() {
   const [wordIndex, setWordIndex] = useState(0);
@@ -9,11 +9,11 @@ export default function Typewriter() {
 
   useEffect(() => {
     const current = words[wordIndex];
-    const timeout = deleting ? 40 : 80;
+    const timeout = deleting ? 35 : 70;
 
     if (!deleting && text === current) {
-      setTimeout(() => setDeleting(true), 1800);
-      return;
+      const t = setTimeout(() => setDeleting(true), 2000);
+      return () => clearTimeout(t);
     }
     if (deleting && text === "") {
       setDeleting(false);
@@ -29,7 +29,7 @@ export default function Typewriter() {
   }, [text, deleting, wordIndex]);
 
   return (
-    <span className="font-mono">
+    <span className="font-mono text-foreground">
       {text}
       <span className="cursor-blink text-muted-foreground">|</span>
     </span>
