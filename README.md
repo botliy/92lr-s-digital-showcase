@@ -1,79 +1,76 @@
-# 92lr (Ansh Singh)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&duration=3000&color=FFFFFF&center=true&vCenter=true&width=500&lines=92lr" />
+</p>
 
-**Developer • Bot Engineer • Platform Builder**
+<p align="center">
+  <b>Ansh Singh</b><br/>
+  Developer • Bot Engineer • Platform Builder
+</p>
 
-Building scalable Discord bots, web platforms, hosting infrastructure, and automation systems. Focused on performance, reliability, and clean user experience.
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Scalable%20Systems-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Discord-Bots-000000?style=for-the-badge&logo=discord&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Stack-Node.js-000000?style=for-the-badge&logo=node.js&logoColor=white"/>
+</p>
 
 ---
 
 ## Overview
 
-I specialize in creating high-performance digital products used by real communities. My work spans Discord bot ecosystems, SaaS-style platforms, hosting solutions, and backend systems.
+Building high-performance Discord bots, web platforms, hosting infrastructure, and automation systems. Focused on speed, scalability, and clean user experience.
 
 ---
 
 ## Projects
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/googlechrome.svg" width="16"/> Botliy
-Discord server & bot listing platform designed for discovery and promotion.
-
-- Website: https://botliy.online  
-- Community: https://discord.botliy.online  
+### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/globe.svg" width="16" style="filter: invert(1);"/> Botliy
+- https://botliy.online  
+- https://discord.botliy.online  
 
 ---
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/digitalocean.svg" width="16"/> Vexanode
-Hosting platform providing VPS, bot hosting, and database solutions.
-
-- Website: https://vexanode.cloud  
-- Community: https://discord.vexanode.cloud  
+### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/server.svg" width="16" style="filter: invert(1);"/> Vexanode
+- https://vexanode.cloud  
+- https://discord.vexanode.cloud  
 
 ---
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="16"/> Revanant
-Advanced Discord security and moderation bot.
-
-- Invite: https://discord.com/oauth2/authorize?client_id=1477510214457626634&permissions=8&integration_type=0&scope=bot+applications.commands  
+### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="16" style="filter: invert(1);"/> Revanant
+- https://discord.com/oauth2/authorize?client_id=1477510214457626634&permissions=8&integration_type=0&scope=bot+applications.commands  
 
 ---
 
-### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" width="16"/> Flixo
-Music bot serving 1.7K+ servers with optimized performance.
-
-- Invite: https://discord.com/oauth2/authorize?client_id=1380994881731952741&permissions=4790026834665408&response_type=code&redirect_uri=https%3A%2F%2Fdiscord.gg%2FZx6C6VN5Rk&integration_type=0&scope=bot+identify  
-- Website: https://flixobit.in  
+### <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/music.svg" width="16" style="filter: invert(1);"/> Flixo
+- https://discord.com/oauth2/authorize?client_id=1380994881731952741&permissions=4790026834665408&response_type=code&redirect_uri=https%3A%2F%2Fdiscord.gg%2FZx6C6VN5Rk&integration_type=0&scope=bot+identify  
+- https://flixobit.in  
 
 ---
 
 ## Tech Stack
 
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/javascript.svg" width="16"/> JavaScript / Node.js  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="16"/> Discord API  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/html5.svg" width="16"/> HTML  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/css3.svg" width="16"/> CSS  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linux.svg" width="16"/> VPS / Linux  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongodb.svg" width="16"/> Databases  
-
----
-
-## What I Build
-
-- Discord Bots  
-- SaaS Platforms  
-- Hosting Systems  
-- Automation Tools  
-- UI Dashboards  
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/javascript.svg" width="18" style="filter: invert(1);"/> 
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="18" style="filter: invert(1);"/> 
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/html5.svg" width="18" style="filter: invert(1);"/> 
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/css3.svg" width="18" style="filter: invert(1);"/> 
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linux.svg" width="18" style="filter: invert(1);"/> 
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/mongodb.svg" width="18" style="filter: invert(1);"/> 
+</p>
 
 ---
 
 ## Contact
 
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="16"/> Discord: 92lr  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" width="16"/> GitHub: https://github.com/titanxdevz  
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" width="16"/> YouTube: https://youtube.com/@titanxdev  
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/discord.svg" width="18" style="filter: invert(1);"/> 92lr  
+  <br/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" width="18" style="filter: invert(1);"/> https://github.com/titanxdevz  
+  <br/>
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" width="18" style="filter: invert(1);"/> https://youtube.com/@titanxdev  
+</p>
 
 ---
 
 ## Philosophy
 
-Build fast. Scale smart. Keep systems reliable.
+> Build fast. Scale smart. Keep systems reliable.
