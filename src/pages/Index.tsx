@@ -11,7 +11,7 @@ const GlobalStyles = () => (
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    :root {
+    .dark {
       --bg:        #000000;
       --surface:   #080808;
       --surface2:  #111111;
@@ -28,19 +28,34 @@ const GlobalStyles = () => (
       --red:       #ef4444;
     }
 
+    .light {
+      --bg:        #ffffff;
+      --surface:   #f8f8f8;
+      --surface2:  #f0f0f0;
+      --surface3:  #e5e5e5;
+      --border:    rgba(0,0,0,0.06);
+      --border2:   rgba(0,0,0,0.1);
+      --border3:   rgba(0,0,0,0.16);
+      --text:      #0a0a0a;
+      --text2:     #555555;
+      --muted:     #999999;
+      --accent:    #4f7cff;
+      --accent2:   #8b5cf6;
+      --green:     #16a34a;
+      --red:       #dc2626;
+    }
+
     html { scroll-behavior: smooth; }
 
     body {
-      background: var(--bg) !important;
-      color: var(--text) !important;
       font-family: 'DM Sans', sans-serif;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
 
     ::-webkit-scrollbar { width: 3px; }
-    ::-webkit-scrollbar-track { background: #000; }
-    ::-webkit-scrollbar-thumb { background: #222; border-radius: 2px; }
+    ::-webkit-scrollbar-track { background: var(--surface); }
+    ::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 2px; }
 
     h1, h2, h3, .syne { font-family: 'Syne', sans-serif; }
     .mono { font-family: 'JetBrains Mono', monospace; }
@@ -53,14 +68,17 @@ const GlobalStyles = () => (
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
       pointer-events: none;
       z-index: 9999;
-      opacity: 0.35;
+      opacity: 0.3;
+    }
+    .light body::before {
+      opacity: 0.12;
     }
 
     /* fine grid */
     .grid-bg {
       background-image:
-        linear-gradient(rgba(255,255,255,0.018) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.018) 1px, transparent 1px);
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
       background-size: 56px 56px;
     }
 
@@ -151,7 +169,7 @@ const GlobalStyles = () => (
 
     /* glass */
     .glass {
-      background: rgba(255,255,255,0.02);
+      background: var(--surface);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
     }
@@ -334,7 +352,7 @@ const GlobalStyles = () => (
 
     /* terminal block */
     .terminal-block {
-      background: #080808;
+      background: var(--surface);
       border: 1px solid var(--border2);
       border-radius: 12px;
       overflow: hidden;
