@@ -178,6 +178,10 @@ const GlobalStyles = () => (
       background: var(--surface3);
       transform: translateY(-2px);
     }
+    .reveal.visible.tech-badge {
+      transition: border-color 0.15s, color 0.15s, background 0.15s, transform 0.15s cubic-bezier(.22,.68,0,1.4);
+    }
+    .stagger .tech-badge { transition-delay: 0ms; }
     .tech-badge .dot {
       width: 6px; height: 6px;
       border-radius: 50%;
