@@ -1,23 +1,29 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { Github, Home } from "lucide-react";
+import { SITE } from "@/data/site";
 
 const NotFound = () => {
-  const location = useLocation();
-
-  useEffect(() => {
-    console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-  }, [location.pathname]);
-
   return (
-    <div className="flex min-h-screen items-center justify-center bg-muted">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-muted-foreground">Oops! Page not found</p>
-        <a href="/" className="text-primary underline hover:text-primary/90">
-          Return to Home
-        </a>
+    <main className="notfound">
+      <div className="shell">
+        <p className="notfound-code">ERROR 404</p>
+        <h1>This page doesn't exist.</h1>
+        <p>
+          The link may be broken or the page moved. Head back to the home page, or reach me at{" "}
+          <a className="text-link" href={`mailto:${SITE.email}`}>
+            {SITE.email}
+          </a>
+          .
+        </p>
+        <div className="notfound-actions">
+          <a className="btn btn-solid" href="/">
+            <Home size={15} aria-hidden="true" /> Back home
+          </a>
+          <a className="btn btn-outline" href={SITE.github} target="_blank" rel="noopener noreferrer">
+            <Github size={15} aria-hidden="true" /> GitHub
+          </a>
+        </div>
       </div>
-    </div>
+    </main>
   );
 };
 
