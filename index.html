@@ -3,16 +3,88 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>92lr | Developer & Digital Creator</title>
-    <meta name="description" content="Portfolio of 92lr (Ansh Singh) — Developer specializing in Discord bots, websites, hosting infrastructure, and automation systems." />
-    <meta name="author" content="92lr" />
-    <meta property="og:title" content="92lr | Developer & Digital Creator" />
-    <meta property="og:description" content="Building scalable, high-performance digital products." />
+    <title>92lr — Ansh Singh | Bots, platforms & infrastructure</title>
+    <meta
+      name="description"
+      content="Ansh Singh (92lr) is an independent developer building Discord bots, web platforms and hosting infrastructure from Gorakhpur, India."
+    />
+    <meta name="author" content="Ansh Singh" />
+    <link rel="canonical" href="https://92lrcorps.xyz/" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+
+    <meta name="theme-color" content="#f3f0e9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0c0a" media="(prefers-color-scheme: dark)" />
+
     <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:url" content="https://92lrcorps.xyz/" />
+    <meta property="og:site_name" content="92lr" />
+    <meta property="og:title" content="92lr — Ansh Singh" />
+    <meta
+      property="og:description"
+      content="Independent developer building Discord bots, web platforms and the infrastructure underneath."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="92lr — Ansh Singh" />
+    <meta
+      name="twitter:description"
+      content="Independent developer building Discord bots, web platforms and the infrastructure underneath."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..600&family=JetBrains+Mono:wght@400..600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark";
+          document.documentElement.classList.remove("light", "dark");
+          document.documentElement.classList.add(theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (error) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ansh Singh",
+        "alternateName": "92lr",
+        "url": "https://92lrcorps.xyz/",
+        "jobTitle": "Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gorakhpur",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        },
+        "sameAs": ["https://github.com/titanxdevz", "https://youtube.com/@titanxdev"]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <p style="padding: 24px; font-family: sans-serif">
+        92lr — Ansh Singh. This portfolio needs JavaScript. Reach me at
+        <a href="mailto:ansh@vexanode.cloud">ansh@vexanode.cloud</a>.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
